@@ -9,7 +9,7 @@ object-oriented interface to a variety of hashing methods.
 
 ## Requirements
 
-* PHP `8.2`, `8.3` or PHP `8.4` (recommended)
+* PHP `8.2`, `8.3`, `8.4`, `8.5` or PHP `8.6` (recommended)
 
 ## Installation
 
